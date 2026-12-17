@@ -1,0 +1,5 @@
+city,year,month,flu_cases,flu_deaths,covid_cases,total_cases,total_deaths
+shanghai,2026,8,56931,0,74631,136249,16
+tianjin,2026,8,1904,0,,18360,0
+shanghai,2026,10,33524,0,3419,43161,22
+tianjin,2026,11,26888,0,,31854,6
