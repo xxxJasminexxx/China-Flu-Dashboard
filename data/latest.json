@@ -1,0 +1,408 @@
+{
+ "updated": "2026-12-17 10:24:14 +08:00",
+ "sentinel": {
+  "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261210_1843521.html",
+  "year": 2026,
+  "week": 49,
+  "date_range": "2026年11月30日—12月6日",
+  "published": "2026-12-10",
+  "ili_pct_national": 7.0,
+  "ili_pct_south": null,
+  "ili_pct_north": null,
+  "hospitals_multipathogen": 216,
+  "outpatient_top3": [
+   {
+    "name": "流感病毒",
+    "pct": 39.9
+   },
+   {
+    "name": "人偏肺病毒",
+    "pct": 6.4
+   },
+   {
+    "name": "鼻病毒",
+    "pct": 5.8
+   }
+  ],
+  "inpatient_top3": [
+   {
+    "name": "流感病毒",
+    "pct": 17.0
+   },
+   {
+    "name": "人偏肺病毒",
+    "pct": 8.8
+   },
+   {
+    "name": "鼻病毒",
+    "pct": 5.8
+   }
+  ],
+  "analysis": "结合全国门急诊发热病例监测情况、哨点医院门急诊流感样病例就诊情况、多病原检测等监测结果分析显示，检出均为已知常见病原体，没有发现未知病原体及其导致的新发传染病。流感病毒是当前主要流行的急性呼吸道传染病病原体。全国流感活动整体处于中流行水平，流行毒株以甲型H1N1亚型为主；5～14岁病例组检测阳性率高于其他年龄组。人偏肺病毒检测阳性率近期呈上升趋势，0～4岁病例组检测阳性率高于其他年龄组。鼻病毒检测阳性率波动下降，14岁以下病例组检测阳性率较高。其他监测的呼吸道病原体阳性率处于低水平。 当前，我国已进入呼吸道传染病高发季。",
+  "pathogens": [
+   {
+    "name": "新型冠状病毒",
+    "outpatient": 0.6,
+    "outpatient_wow": 0.1,
+    "inpatient": 0.4,
+    "inpatient_wow": -0.2
+   },
+   {
+    "name": "流感病毒",
+    "outpatient": 39.9,
+    "outpatient_wow": 6.6,
+    "inpatient": 17.0,
+    "inpatient_wow": 1.7
+   },
+   {
+    "name": "呼吸道合胞病毒",
+    "outpatient": 1.3,
+    "outpatient_wow": -0.2,
+    "inpatient": 2.1,
+    "inpatient_wow": 0.0
+   },
+   {
+    "name": "腺病毒",
+    "outpatient": 1.0,
+    "outpatient_wow": -0.4,
+    "inpatient": 0.9,
+    "inpatient_wow": -0.6
+   },
+   {
+    "name": "人偏肺病毒",
+    "outpatient": 6.4,
+    "outpatient_wow": 0.3,
+    "inpatient": 8.8,
+    "inpatient_wow": 1.0
+   },
+   {
+    "name": "副流感病毒",
+    "outpatient": 2.3,
+    "outpatient_wow": -0.5,
+    "inpatient": 2.2,
+    "inpatient_wow": -0.2
+   },
+   {
+    "name": "普通冠状病毒",
+    "outpatient": 1.7,
+    "outpatient_wow": 0.6,
+    "inpatient": 0.9,
+    "inpatient_wow": -0.4
+   },
+   {
+    "name": "博卡病毒",
+    "outpatient": 1.0,
+    "outpatient_wow": -0.5,
+    "inpatient": 2.8,
+    "inpatient_wow": -0.8
+   },
+   {
+    "name": "鼻病毒",
+    "outpatient": 5.8,
+    "outpatient_wow": -1.6,
+    "inpatient": 5.8,
+    "inpatient_wow": -1.5
+   },
+   {
+    "name": "肠道病毒",
+    "outpatient": 2.0,
+    "outpatient_wow": -0.5,
+    "inpatient": 1.6,
+    "inpatient_wow": -0.6
+   },
+   {
+    "name": "肺炎支原体",
+    "outpatient": 0.4,
+    "outpatient_wow": 0.0,
+    "inpatient": 1.9,
+    "inpatient_wow": 0.4
+   }
+  ],
+  "region_top3": {
+   "south": {
+    "outpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ],
+    "inpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ]
+   },
+   "north": {
+    "outpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ],
+    "inpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ]
+   }
+  },
+  "age_top3": [
+   {
+    "group": "0～4岁",
+    "outpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ],
+    "inpatient": [
+     "人偏肺病毒",
+     "流感病毒",
+     "博卡病毒"
+    ]
+   },
+   {
+    "group": "5～14岁",
+    "outpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ],
+    "inpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "肺炎支原体"
+    ]
+   },
+   {
+    "group": "15～59岁",
+    "outpatient": [
+     "流感病毒",
+     "鼻病毒",
+     "人偏肺病毒"
+    ],
+    "inpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ]
+   },
+   {
+    "group": "60岁及以上",
+    "outpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ],
+    "inpatient": [
+     "流感病毒",
+     "人偏肺病毒",
+     "鼻病毒"
+    ]
+   }
+  ],
+  "warnings": [
+   "缺少字段: 南方ILI%",
+   "缺少字段: 北方ILI%"
+  ],
+  "stale": false
+ },
+ "cnic": {
+  "issue": 938,
+  "summary_as_of": "2026 年 12 月 6 日",
+  "summary": "· 监测数据显示，本周南、北方省份流感病毒检测阳性率上升，全国检出流感阳性样本中 A(H1N1)pdm09 占比 77.4%，A(H3N2)占比 3.7%，B（Victoria）系占比 18.9%。全国共报告 485 起流感样病例暴发疫情。\n· 国家流感中心对 2026 年 3 月 30 日－2026 年 12 月 6 日（以实验日期统计）期间收检的部分流感病毒 毒 株 进 行 抗 原 性 分 析 ， 结 果 显 示 ： 在 A(H1N1)pdm09 亚 型 流 感 病 毒 毒 株 中 有 96.0% （ 265/276 ） 为 A/Missouri/11/2025 的类似株；在 A(H3N2)亚型流感病毒毒株中有 82.5%（527/639）为 A/Darwin/1454/2025 （鸡胚株）的类似株，91.1%（582/639）为 A/Darwin/1415/2025（细胞株）的类似株；在 B(Victoria)系流 感病毒毒株中有 94.1%（862/916）为 B/Tokyo/EIS13-175/2025 的类似株。\n· 国家流感中心对 2026 年 3 月 30 日以来收检的部分流感病毒毒株进行耐药性分析，结果显示：所有 A(H1N1)pdm09 流感病毒毒株均对神经氨酸酶抑制剂敏感；在 A(H3N2)亚型和 B(Victoria)系流感病毒毒株 中分别有 0.2%（1/596）和 0.3%（2/778）对神经氨酸酶抑制剂敏感性降低，其余 A(H3N2)亚型和 B(Victoria) 系流感病毒毒株均对神经氨酸酶抑制剂敏感。所有 A(H1N1)pdm09、A(H3N2)亚型和 B(Victoria)系流感病毒 毒株均对聚合酶抑制剂敏感。",
+  "ili": {
+   "south": {
+    "current": 6.4,
+    "prev_week": 5.6,
+    "same_week_prior_years": {
+     "2023": 9.5,
+     "2025": 11.2
+    }
+   },
+   "north": {
+    "current": 7.7,
+    "prev_week": 6.6,
+    "same_week_prior_years": {
+     "2024": 4.7,
+     "2025": 7.9
+    }
+   }
+  },
+  "lab": {
+   "south": {
+    "tested": 11400,
+    "positive": 3493,
+    "positive_pct": 30.6,
+    "a": 2486,
+    "h1n1pdm09": 2274,
+    "h1n1pdm09_pct": 65.1,
+    "h3n2": 212,
+    "h3n2_pct": 6.1,
+    "a_unsubtyped": 0,
+    "b": 1007,
+    "b_unlineaged": 0,
+    "victoria": 1007,
+    "victoria_pct": 28.8,
+    "yamagata": 0
+   },
+   "north": {
+    "tested": 10570,
+    "positive": 4214,
+    "positive_pct": 39.9,
+    "a": 3762,
+    "h1n1pdm09": 3693,
+    "h1n1pdm09_pct": 87.6,
+    "h3n2": 69,
+    "h3n2_pct": 1.7,
+    "a_unsubtyped": 0,
+    "b": 452,
+    "b_unlineaged": 0,
+    "victoria": 452,
+    "victoria_pct": 10.7,
+    "yamagata": 0
+   },
+   "total": {
+    "tested": 21970,
+    "positive": 7707,
+    "positive_pct": 35.1,
+    "a": 6248,
+    "h1n1pdm09": 5967,
+    "h1n1pdm09_pct": 77.4,
+    "h3n2": 281,
+    "h3n2_pct": 3.7,
+    "a_unsubtyped": 0,
+    "b": 1459,
+    "b_unlineaged": 0,
+    "victoria": 1459,
+    "victoria_pct": 18.9,
+    "yamagata": 0
+   }
+  },
+  "outbreaks_week": {
+   "total": 485,
+   "by_type": {
+    "A(H1N1)pdm09": 268,
+    "A(H3N2)": 4,
+    "A 型（亚型未显示）": 2,
+    "B(Victoria)": 53,
+    "B 型（系未显示）": 3,
+    "混合型": 62,
+    "流感阴性": 28,
+    "未检测": 65
+   }
+  },
+  "outbreaks_season": {
+   "year": 2026,
+   "start_week": 14,
+   "end_week": 49,
+   "total": 1865,
+   "by_type": {
+    "B(Victoria)": 464,
+    "A(H3N2)": 123,
+    "A(H1N1)pdm09": 767,
+    "A 型（亚型未显示）": 33,
+    "B 型（分系未显示）": 10,
+    "混合型": 231,
+    "流感阴性": 109,
+    "未检测": 128
+   },
+   "south": 966,
+   "north": 899,
+   "by_region": {
+    "西南": 697,
+    "华北": 213,
+    "西北": 261,
+    "华南": 89,
+    "华东": 300,
+    "华中": 74,
+    "东北": 231
+   }
+  },
+  "source_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/t20261210_1843522.htm",
+  "pdf_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/P020261210456546863738.pdf",
+  "year": 2026,
+  "week": 49,
+  "published": "2026-12-10",
+  "warnings": [],
+  "stale": false
+ },
+ "cities": {
+  "chongqing": {
+   "name": "重庆",
+   "source_url": "https://www.cqcdc.org/index.php?a=shows&catid=209&id=4266",
+   "year": 2026,
+   "week": 49,
+   "published": "2026-12-11",
+   "date_range": "11月30日-12月6日",
+   "outpatient_top": [
+    {
+     "name": "流感病毒",
+     "pct": 28.0
+    },
+    {
+     "name": "人偏肺病毒",
+     "pct": 12.0
+    },
+    {
+     "name": "鼻病毒",
+     "pct": 6.0
+    }
+   ],
+   "inpatient_top": [
+    {
+     "name": "流感病毒",
+     "pct": 14.0
+    },
+    {
+     "name": "鼻病毒",
+     "pct": 11.0
+    },
+    {
+     "name": "人偏肺病毒",
+     "pct": 9.0
+    }
+   ],
+   "analysis": "本周哨点多病原监测结果提示，我市呈现多种呼吸道病原体共同循环流行的态势，流感病毒、人偏肺病毒、鼻病毒为当前主要活跃病原体。为防范呼吸道传染病疫情，建议重点机构和场所做好健康监测，及时发现和处置聚集性疫情。",
+   "stale": false
+  },
+  "shanghai": {
+   "name": "上海",
+   "source_url": "https://wsjkw.sh.gov.cn/yqxx/20261130/fbb35d83ae2640ab9fe58828fe97c12b.html",
+   "year": 2026,
+   "month": 10,
+   "published": "2026-11-30",
+   "flu_cases": 33524,
+   "flu_deaths": 0,
+   "covid_cases": 3419,
+   "total_cases": 43161,
+   "total_deaths": 22,
+   "stale": false
+  },
+  "tianjin": {
+   "name": "天津",
+   "source_url": "https://wsjk.tj.gov.cn/tjsjbyf/xwdt/gzdt/202612/t20261207_7682603.html",
+   "year": 2026,
+   "month": 11,
+   "published": "2026-12-07",
+   "b_class_cases": 1694,
+   "top_b": [
+    "病毒性肝炎",
+    "细菌性和阿米巴性痢疾",
+    "梅毒",
+    "肺结核",
+    "新型冠状病毒感染"
+   ],
+   "c_class_cases": 30160,
+   "top_c": [
+    "流行性感冒",
+    "其他感染性腹泻病",
+    "手足口病"
+   ],
+   "docx_url": "https://wsjk.tj.gov.cn/tjsjbyf/xwdt/gzdt/202612/W020261207610548330056.docx",
+   "flu_cases": 26888,
+   "flu_deaths": 0,
+   "total_cases": 31854,
+   "total_deaths": 6,
+   "stale": false
+  },
+  "updated": "2026-12-17 10:25:37 +08:00"
+ }
+}
