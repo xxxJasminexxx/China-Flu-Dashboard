@@ -944,7 +944,7 @@ function dotRangeChart(container, rows) {
     const anchor = Math.max(X(r.value), r.hi != null ? X(r.hi) : 0) + 9;
     const val = svgEl("text", { x: anchor, y: yc + 4, class: "bar-value" });
     val.textContent = `${r.value}%` +
-      (r.wow == null ? "" : `  ${r.wow > 0 ? "↑" : r.wow < 0 ? "↓" : "→"}${Math.abs(r.wow)}`);
+      (r.wow == null ? "" : `  ${r.wow > 0 ? "↑" : r.wow < 0 ? "↓" : "→"}${Math.abs(r.wow)}pp`);
     svg.appendChild(val);
     if (r.flag) {
       const tag = svgEl("text", { x: W - 6, y: yc + 4, "text-anchor": "end", class: "flag-tag" });
@@ -962,7 +962,7 @@ function dotRangeChart(container, rows) {
 
 function pathogenTip(r) {
   let html = `<b>${r.label}</b><br>${tf("path_tip", { v: r.value })}`;
-  if (r.wow != null) html += `　${r.wow > 0 ? "↑" : r.wow < 0 ? "↓" : "→"}${Math.abs(r.wow)}`;
+  if (r.wow != null) html += `　${LANG === "en" ? "WoW" : "较上周"} ${r.wow > 0 ? "↑" : r.wow < 0 ? "↓" : "→"}${Math.abs(r.wow)}${LANG === "en" ? " pp" : " 个百分点"}`;
   if (r.lo != null) {
     const span = r.from ? `（${fmtDate(isoDate(r.from[0], r.from[1]))}–${fmtDate(isoDate(r.to[0], r.to[1]))}）` : "";
     html += `<br>${t("path_ref_head")}${span}<br>${tf("path_ref", { lo: r.lo, hi: r.hi, med: r.med, n: r.n })}` +
@@ -990,8 +990,26 @@ function renderPathogens(d, tr, scene) {
     });
   }
   rows.sort((a, b) => b.value - a.value);
-  $("pathogen-chart").innerHTML = "";
-  if (rows.length) dotRangeChart($("pathogen-chart"), rows);
+  // Self-contained explanatory key; stays in sync with language and ILI/SARI switch.
+  const chart = $("pathogen-chart");
+  let key = document.getElementById("pathogen-visual-key");
+  if (!key) {
+    key = document.createElement("div");
+    key.id = "pathogen-visual-key";
+    chart.parentNode.insertBefore(key, chart);
+  }
+  const en = LANG === "en";
+  key.setAttribute("role", "note");
+  key.setAttribute("aria-label", en ? "How to read the pathogen chart" : "病原体图表阅读说明");
+  key.style.cssText = "display:flex;flex-wrap:wrap;gap:9px 17px;align-items:center;padding:11px 14px;margin:12px 0 8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;font-size:13px;line-height:1.6;color:#334155";
+  key.innerHTML = `
+    <span style="font-weight:600;color:#334155">${en ? "Compared with last year:" : "与去年同期相比："}</span>
+    <span><span aria-hidden="true" style="color:#b91c1c;font-size:17px">●</span> ${en ? "Above historical range" : "高于去年同期范围"}</span>
+    <span><span aria-hidden="true" style="color:var(--flu,#64748b);font-size:17px">●</span> ${en ? "Within historical range" : "处于去年同期范围"}</span>
+    <span><span aria-hidden="true" style="color:#1d4ed8;font-size:17px">●</span> ${en ? "Below historical range" : "低于去年同期范围"}</span>
+    <span style="flex-basis:100%;color:#64748b;font-size:12px">${en ? "Gray bar: last year's min–max (±3 weeks); gray tick: median of the same 7-week reference window. Arrows beside values: week-over-week change in percentage points (pp), not year-over-year change." : "灰色横条：去年同期前后3周的最低至最高值；灰色竖线：去年同期前后3周的中位数。数值旁的 ↑ ↓ → 表示较上周变化（pp，即百分点），不是同比变化。"}</span>`;
+  chart.innerHTML = "";
+  if (rows.length) dotRangeChart(chart, rows);
   $("pathogen-legend").innerHTML = `<span class="dash-note">${t("path_legend")}</span>`;
 }
 
