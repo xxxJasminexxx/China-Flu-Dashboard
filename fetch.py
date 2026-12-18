@@ -32,8 +32,8 @@ OUTBREAK_CSV = os.path.join(ARCHIVE_DIR, "outbreaks-weekly.csv")
 CITY_TOP_CSV = os.path.join(ARCHIVE_DIR, "city-weekly-top.csv")
 CITY_MONTH_CSV = os.path.join(ARCHIVE_DIR, "city-monthly-cases.csv")
 
-# ili-weekly.csv 的 source 列优先级：本周值 > 前一周值 > 往年同期对照值
-ILI_PRIORITY = {"current": 3, "prev_week": 2, "comparison": 1}
+# ili-weekly.csv 的 source 列优先级：后续周报回述的上周修订值 > 当周首次发布值 > 往年同期对照值
+ILI_PRIORITY = {"current": 2, "prev_week": 3, "comparison": 1}
 
 
 def now_bjt():
@@ -96,7 +96,7 @@ def merge_csv(path, header, key_idx, new_rows, sort_idx=None):
 
 
 def merge_ili(new_rows):
-    """ILI 归并不简单覆盖：source 列优先级高的胜出（本周值覆盖对照值）。"""
+    """ILI 归并按来源优先级合并；下一期周报回述可修订当周首次发布值。"""
     header = ["year", "week", "scope", "pct", "source"]
     rows = read_csv_rows(ILI_CSV)
     if rows and rows[0] == header:
