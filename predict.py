@@ -27,6 +27,7 @@
 """
 
 import csv
+import hashlib
 import json
 import math
 import os
@@ -662,8 +663,30 @@ def analyze_scope(S):
     }
 
 
+def history_signature(hist):
+    """Fingerprint the actual ILI values used by the forecast, independent of CSV order."""
+    payload = {
+        scope: sorted((int(i), float(v)) for i, v in hist.get(scope, {}).items())
+        for scope in SCOPES
+    }
+    encoded = json.dumps(payload, sort_keys=True, separators=(",", ":"), allow_nan=False)
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+
+
 def build_forecast():
     hist = load_history()
+    signature = history_signature(hist)
+    # No input changes: do not recalculate or overwrite the forecast timestamp.
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            previous = json.load(f)
+        if (isinstance(previous, dict)
+                and previous.get("input_signature") == signature
+                and previous.get("regions")):
+            print("预测: ILI历史数据未变化，保留原预测和生成日期")
+            return previous
+    except (OSError, ValueError, TypeError):
+        pass
     regions = {}
     for scope in SCOPES:
         r = analyze_scope(hist.get(scope) or {})
@@ -674,6 +697,7 @@ def build_forecast():
         return None
     out = {
         "generated": date.today().isoformat(),
+        "input_signature": signature,
         "horizon": HORIZON,
         "method": "walk-forward equal-weight combination of seasonal-baseline / Fourier-harmonic ridge / "
                   "harmonic-baseline + AR-anomaly models (no model picking, so backtest errors carry no "

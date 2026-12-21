@@ -22,7 +22,8 @@ const I18N = {
     trend_h2: "流感样病例占比趋势（<span class=\"term\" data-term=\"ilipct\">ILI%</span>）",
     trend_note: "哨点医院流感样病例占门急诊就诊总数比例。数据源：国家流感中心流感监测周报（南/北方）、中疾控哨点监测周报（全国）。历史数据随周报滚动累积，悬浮可逐周读数。",
     fc_h2: "流感样病例占比 · 短期预测",
-    fc_range: "（生成于 {d}）",
+    fc_range: "预测生成日期：{d}  ·  预测依据数据截至：{w}",
+    fc_asof_multi: "南方 {s} / 北方 {n} / 全国 {a}",
     fc_note: "方法：13 个统计模型（季节基线、傅里叶谐波回归、谐波基线+异常自回归等）加权组合，权重按各模型的历史误差指数加权——误差越小的权重越高，且权重只用到当期为止的数据；区间由走窗回测残差标定。纯统计外推，不构成医疗建议。详见下方回测。",
     bt_h2: "预测回测（模型表现）",
     bt_note: "用走窗回测检验整套流程：每个起点只用当时可得的数据出预测，再与实际值比较——因此下面的误差就是这套流程当时会交付的精度。<span class=\"term\" data-term=\"weights\">组合权重</span>强度由回测自动挑选（近端更偏向历史误差小的模型，远端收缩回接近等权）。区间宽度在前半段标定，命中率在后半段（留出期）统计；留出样本不足 20 个时不报命中率。虚线为逐周的 1 步预测，阴影为其 80% 区间。",
@@ -124,7 +125,8 @@ const I18N = {
     trend_h2: "Influenza-like illness share (<span class=\"term\" data-term=\"ilipct\">ILI%</span>) trend",
     trend_note: "Share of outpatient visits that are influenza-like illness (ILI) at sentinel hospitals. Sources: National Influenza Center weekly reports (South/North); China CDC sentinel surveillance (National). History accumulates weekly — hover to read values.",
     fc_h2: "Influenza-like illness share · short-term forecast",
-    fc_range: "(generated {d})",
+    fc_range: "Forecast generated: {d}  ·  Data through: {w}",
+    fc_asof_multi: "South {s} / North {n} / National {a}",
     fc_note: "Method: 13 statistical models (seasonal baseline, Fourier-harmonic ridge, harmonic-baseline + AR-anomaly, …) combined with exponential weights on each model's historical error — smaller error, larger weight, using only data available at the time; intervals calibrated from walk-forward residuals. Pure statistical extrapolation — not medical advice. See the backtest below.",
     bt_h2: "Forecast Backtest (Model Performance)",
     bt_note: "The whole pipeline is checked by walk-forward backtest: at every origin it predicts using only data available then, and the result is compared with what actually happened — so the errors below are what this pipeline would have delivered at the time. The <span class=\"term\" data-term=\"weights\">weight strength</span> is picked automatically from the backtest (near horizons lean on the historically most accurate models; longer horizons shrink back toward equal weights). Interval widths are calibrated on the first half; hit rates are measured on the holdout half and are omitted when the holdout has fewer than 20 points. The dashed line is the weekly 1-step forecast; the band is its 80% interval.",
@@ -605,7 +607,18 @@ function peakStats(seasons) {
 function renderForecast(f, tr) {
   const names = { south: t("south_p"), north: t("north_p"), national: t("national") };
   $("forecast-section").style.display = "";
-  $("forecast-range").textContent = f.generated ? tf("fc_range", { d: f.generated }) : "";
+  // Forecast origin is the last observed ILI week, not the date of generation.
+  const scopes = ["south", "north", "national"];
+  const origins = scopes.map(k => {
+    const r = f.regions && f.regions[k];
+    return r && r.from && Number.isInteger(Number(r.from.year)) && Number.isInteger(Number(r.from.week))
+      ? fmtYW(r.from.year, r.from.week) : null;
+  });
+  const available = origins.filter(Boolean);
+  const asOf = !available.length ? "—" :
+    available.every(w => w === available[0]) ? available[0] :
+    tf("fc_asof_multi", { s: origins[0] || "—", n: origins[1] || "—", a: origins[2] || "—" });
+  $("forecast-range").textContent = tf("fc_range", { d: f.generated || "—", w: asOf });
   $("fc-week-note").textContent = t("fc_week_note");
 
   const html = [];
