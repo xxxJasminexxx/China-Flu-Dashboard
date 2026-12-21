@@ -237,7 +237,7 @@ const DISEASE_EN = {
 const pName = (n) => LANG === "en" ? (PATHOGEN_EN[n] || DISEASE_EN[n] || n) : n;
 
 const $ = (id) => document.getElementById(id);
-const fmtPct = (v) => (v === null || v === undefined) ? "—" : v + "%";
+const fmtPct = (v) => (v === null || v === undefined || !Number.isFinite(Number(v))) ? "—" : Number(v).toFixed(1) + "%";
 const fmtNum = (v) => (v === null || v === undefined) ? "—" : Number(v).toLocaleString();
 const staleBadge = (d) => d && d.stale ? `<span class="badge-stale">${t("stale_badge")}</span>` : "";
 
@@ -383,7 +383,7 @@ function lineChart(container, series, opts) {
       for (const s of series) {
         const p = s.points.find(q => q.x === best);
         if (!p) continue;
-        let line = `<br><span style="color:${s.color}">■</span> ${s.name || ""}${s.dash ? t("forecast_tag") : ""} ${p.y}%`;
+        let line = `<br><span style="color:${s.color}">■</span> ${s.name || ""}${s.dash ? t("forecast_tag") : ""} ${Number(p.y).toFixed(1)}%`;
         if (s.bandTip && s.band) {
           const lo = s.band.lo.find(q => q.x === best), hi = s.band.hi.find(q => q.x === best);
           if (lo && hi) line += `（${lo.y}–${hi.y}%）`;
@@ -638,14 +638,14 @@ function renderForecast(f, tr) {
 
     // 历年同期位置
     const h = histSameWeek(tr, key, curSy, sw0);
-    const pos = h ? tf("fc_pos", { c: r.current, min: h.min, max: h.max, med: h.med, n: h.n }) : "";
+    const pos = h ? tf("fc_pos", { c: Number(r.current).toFixed(1), min: Number(h.min).toFixed(1), max: Number(h.max).toFixed(1), med: Number(h.med).toFixed(1), n: h.n }) : "";
 
     // 逐周（日期为主，周次放悬浮提示）
     const seq = r.points.map(p => {
       const d = weekStart(p.year, p.week);
       return `<div class="fc-step" title="${fmtYW(p.year, p.week)} ${fmtDate(d)}–${fmtDate(addDays(d, 6))}">` +
         `<div class="fc-week">${fmtDate(d)}</div>` +
-        `<div class="fc-val">${p.pct}%</div><div class="fc-range">${p.lo}–${p.hi}</div></div>`;
+        `<div class="fc-val">${Number(p.pct).toFixed(1)}%</div><div class="fc-range">${Number(p.lo).toFixed(1)}–${Number(p.hi).toFixed(1)}</div></div>`;
     }).join("");
 
     // 历年主高峰（统计摘要）
@@ -655,7 +655,7 @@ function renderForecast(f, tr) {
       from: fmtDate(addDays(base, pk.minIdx * 7)),
       to: fmtDate(addDays(base, pk.maxIdx * 7)),
       med: fmtDate(addDays(base, pk.medIdx * 7)),
-      p: pk.medPct, n: pk.n,
+      p: Number(pk.medPct).toFixed(1), n: pk.n,
     }) : "";
 
     html.push(`<div class="fc-card"><h3>${names[key]}${r.low_confidence ? `<span class="badge-stale">${t("low_conf")}</span>` : ""}</h3>
