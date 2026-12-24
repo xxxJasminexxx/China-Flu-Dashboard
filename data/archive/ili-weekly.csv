@@ -663,5 +663,7 @@ year,week,scope,pct,source
 2026,49,north,7.6,prev_week
 2026,49,south,6.4,prev_week
 2026,50,national,7.1,current
-2026,50,north,7.6,current
-2026,50,south,6.8,current
+2026,50,north,7.6,prev_week
+2026,50,south,6.7,prev_week
+2026,51,north,7.6,current
+2026,51,south,7.6,current
