@@ -1,129 +1,129 @@
 {
- "updated": "2026-12-24 17:23:43 +08:00",
+ "updated": "2026-12-25 17:20:59 +08:00",
  "sentinel": {
-  "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261217_1843651.html",
+  "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261224_1843895.html",
   "year": 2026,
-  "week": 50,
-  "date_range": "2026年12月7日—12月13日",
-  "published": "2026-12-17",
-  "ili_pct_national": 7.1,
+  "week": 51,
+  "date_range": "2026年12月14日—12月20日",
+  "published": "2026-12-24",
+  "ili_pct_national": 7.6,
   "ili_pct_south": null,
   "ili_pct_north": null,
   "hospitals_multipathogen": 216,
   "outpatient_top3": [
    {
     "name": "流感病毒",
-    "pct": 41.6
+    "pct": 44.4
    },
    {
     "name": "人偏肺病毒",
-    "pct": 6.6
-   },
-   {
-    "name": "鼻病毒",
-    "pct": 5.7
-   }
-  ],
-  "inpatient_top3": [
-   {
-    "name": "流感病毒",
-    "pct": 19.3
-   },
-   {
-    "name": "人偏肺病毒",
-    "pct": 7.5
+    "pct": 5.8
    },
    {
     "name": "鼻病毒",
     "pct": 5.1
    }
   ],
-  "analysis": "结合全国门急诊发热病例监测情况、哨点医院门急诊流感样病例就诊情况、多病原检测等监测结果分析显示，检出均为已知常见病原体，没有发现未知病原体及其导致的新发传染病。流感病毒是当前主要流行的急性呼吸道传染病病原体。全国流感活动整体处于中流行水平，流行毒株以甲型H1N1亚型为主；5～14岁病例组检测阳性率高于其他年龄组。人偏肺病毒检测阳性率近期呈上升趋势，0～4岁病例组检测阳性率高于其他年龄组。鼻病毒检测阳性率呈下降趋势。其他监测的呼吸道病原体阳性率处于低水平。 当前，我国已进入呼吸道传染病高发季。",
-  "pathogens": [
-   {
-    "name": "新型冠状病毒",
-    "outpatient": 0.4,
-    "outpatient_wow": -0.2,
-    "inpatient": 0.6,
-    "inpatient_wow": 0.2
-   },
+  "inpatient_top3": [
    {
     "name": "流感病毒",
-    "outpatient": 41.6,
-    "outpatient_wow": 1.3,
-    "inpatient": 19.3,
-    "inpatient_wow": 1.8
-   },
-   {
-    "name": "呼吸道合胞病毒",
-    "outpatient": 1.6,
-    "outpatient_wow": 0.4,
-    "inpatient": 3.0,
-    "inpatient_wow": 1.0
-   },
-   {
-    "name": "腺病毒",
-    "outpatient": 1.3,
-    "outpatient_wow": 0.3,
-    "inpatient": 1.1,
-    "inpatient_wow": 0.3
+    "pct": 20.6
    },
    {
     "name": "人偏肺病毒",
-    "outpatient": 6.6,
-    "outpatient_wow": 0.3,
-    "inpatient": 7.5,
-    "inpatient_wow": -1.5
+    "pct": 8.8
+   },
+   {
+    "name": "鼻病毒",
+    "pct": 5.1
+   }
+  ],
+  "analysis": "结合全国门急诊发热病例监测情况、哨点医院门急诊流感样病例就诊情况、多病原检测等监测结果分析显示，检出均为已知常见病原体，没有发现未知病原体及其导致的新发传染病。流感病毒是当前主要流行的急性呼吸道传染病病原体。全国流感活动整体上升趋缓，流行毒株以甲型H1N1亚型为主；5～14岁病例组检测阳性率高于其他年龄组。人偏肺病毒检测阳性率本周有所波动，0～4岁病例组检测阳性率高于其他年龄组。鼻病毒检测阳性率呈下降趋势。呼吸道合胞病毒检测阳性率在0～4岁病例组较高，且呈上升趋势。其他监测的呼吸道病原体阳性率处于低水平。 当前，我国已处于呼吸道传染病高发季。",
+  "pathogens": [
+   {
+    "name": "新型冠状病毒",
+    "outpatient": 0.3,
+    "outpatient_wow": 0.0,
+    "inpatient": 0.2,
+    "inpatient_wow": -0.4
+   },
+   {
+    "name": "流感病毒",
+    "outpatient": 44.4,
+    "outpatient_wow": 2.3,
+    "inpatient": 20.6,
+    "inpatient_wow": 1.3
+   },
+   {
+    "name": "呼吸道合胞病毒",
+    "outpatient": 2.4,
+    "outpatient_wow": 0.7,
+    "inpatient": 3.5,
+    "inpatient_wow": 0.3
+   },
+   {
+    "name": "腺病毒",
+    "outpatient": 1.5,
+    "outpatient_wow": 0.1,
+    "inpatient": 1.1,
+    "inpatient_wow": 0.0
+   },
+   {
+    "name": "人偏肺病毒",
+    "outpatient": 5.8,
+    "outpatient_wow": -0.7,
+    "inpatient": 8.8,
+    "inpatient_wow": 1.3
    },
    {
     "name": "副流感病毒",
-    "outpatient": 2.1,
-    "outpatient_wow": -0.2,
-    "inpatient": 2.5,
-    "inpatient_wow": 0.3
+    "outpatient": 1.7,
+    "outpatient_wow": -0.4,
+    "inpatient": 1.8,
+    "inpatient_wow": -0.7
    },
    {
     "name": "普通冠状病毒",
-    "outpatient": 1.4,
-    "outpatient_wow": -0.3,
-    "inpatient": 1.2,
-    "inpatient_wow": 0.3
+    "outpatient": 1.8,
+    "outpatient_wow": 0.3,
+    "inpatient": 1.5,
+    "inpatient_wow": 0.4
    },
    {
     "name": "博卡病毒",
     "outpatient": 1.0,
     "outpatient_wow": 0.0,
-    "inpatient": 2.4,
-    "inpatient_wow": -0.3
+    "inpatient": 2.3,
+    "inpatient_wow": -0.2
    },
    {
     "name": "鼻病毒",
-    "outpatient": 5.7,
-    "outpatient_wow": 0.0,
+    "outpatient": 5.1,
+    "outpatient_wow": -0.7,
     "inpatient": 5.1,
-    "inpatient_wow": -0.6
+    "inpatient_wow": 0.0
    },
    {
     "name": "肠道病毒",
-    "outpatient": 1.9,
-    "outpatient_wow": -0.1,
-    "inpatient": 1.2,
-    "inpatient_wow": -0.4
+    "outpatient": 2.0,
+    "outpatient_wow": 0.0,
+    "inpatient": 1.1,
+    "inpatient_wow": -0.1
    },
    {
     "name": "肺炎支原体",
-    "outpatient": 0.1,
-    "outpatient_wow": -0.3,
-    "inpatient": 1.7,
-    "inpatient_wow": -0.3
+    "outpatient": 0.3,
+    "outpatient_wow": 0.2,
+    "inpatient": 0.9,
+    "inpatient_wow": -0.8
    }
   ],
   "region_top3": {
    "south": {
     "outpatient": [
      "流感病毒",
-     "人偏肺病毒",
-     "鼻病毒"
+     "鼻病毒",
+     "人偏肺病毒"
     ],
     "inpatient": [
      "流感病毒",
@@ -140,7 +140,7 @@
     "inpatient": [
      "流感病毒",
      "人偏肺病毒",
-     "鼻病毒"
+     "呼吸道合胞病毒"
     ]
    }
   },
@@ -155,7 +155,7 @@
     "inpatient": [
      "流感病毒",
      "人偏肺病毒",
-     "鼻病毒"
+     "呼吸道合胞病毒"
     ]
    },
    {
@@ -168,7 +168,7 @@
     "inpatient": [
      "流感病毒",
      "人偏肺病毒",
-     "肺炎支原体"
+     "鼻病毒"
     ]
    },
    {
@@ -405,6 +405,6 @@
    "total_deaths": 6,
    "stale": true
   },
-  "updated": "2026-12-24 17:26:04 +08:00"
+  "updated": "2026-12-25 17:23:31 +08:00"
  }
 }
