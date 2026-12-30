@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 00:45:22 +08:00",
+ "updated": "2026-12-31 01:28:30 +08:00",
  "sentinel": {
   "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261224_1843895.html",
   "year": 2026,
@@ -313,13 +313,13 @@
     "华北": 303,
     "西北": 344,
     "华南": 122,
-    "华东": 314,
+    "华东": 563,
     "华中": 112,
-    "东北": 563
+    "东北": 314
    }
   },
   "source_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/t20261224_1843898.htm",
-  "pdf_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/P020261224622174885777.pdf",
+  "pdf_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/P020261230551991795561.pdf",
   "year": 2026,
   "week": 51,
   "published": "2026-12-24",
@@ -329,37 +329,37 @@
  "cities": {
   "chongqing": {
    "name": "重庆",
-   "source_url": "https://www.cqcdc.org/index.php?a=shows&catid=209&id=4266",
+   "source_url": "https://www.cqcdc.org/index.php?a=shows&catid=209&id=4274",
    "year": 2026,
-   "week": 49,
-   "published": "2026-12-11",
-   "date_range": "11月30日-12月6日",
+   "week": 51,
+   "published": "2026-12-30",
+   "date_range": "12月14日-12月20日",
    "outpatient_top": [
     {
      "name": "流感病毒",
-     "pct": 28.0
+     "pct": 34.0
     },
     {
      "name": "人偏肺病毒",
-     "pct": 12.0
+     "pct": 11.0
     },
     {
      "name": "鼻病毒",
-     "pct": 6.0
+     "pct": 7.0
     }
    ],
    "inpatient_top": [
     {
      "name": "流感病毒",
-     "pct": 14.0
-    },
-    {
-     "name": "鼻病毒",
-     "pct": 11.0
+     "pct": 15.0
     },
     {
      "name": "人偏肺病毒",
-     "pct": 9.0
+     "pct": 11.0
+    },
+    {
+     "name": "鼻病毒",
+     "pct": 10.0
     }
    ],
    "analysis": "本周哨点多病原监测结果提示，我市呈现多种呼吸道病原体共同循环流行的态势，流感病毒、人偏肺病毒、鼻病毒为当前主要活跃病原体。为防范呼吸道传染病疫情，建议重点机构和场所做好健康监测，及时发现和处置聚集性疫情。",
@@ -405,6 +405,6 @@
    "total_deaths": 6,
    "stale": true
   },
-  "updated": "2026-12-30 00:47:52 +08:00"
+  "updated": "2026-12-31 01:30:49 +08:00"
  }
 }
