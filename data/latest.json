@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-31 01:28:30 +08:00",
+ "updated": "2027-01-01 00:42:56 +08:00",
  "sentinel": {
-  "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261224_1843895.html",
+  "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261231_1844140.html",
   "year": 2026,
-  "week": 51,
-  "date_range": "2026年12月14日—12月20日",
-  "published": "2026-12-24",
-  "ili_pct_national": 7.6,
+  "week": 52,
+  "date_range": "2026年12月21日—12月27日",
+  "published": "2026-12-31",
+  "ili_pct_national": 8.5,
   "ili_pct_south": null,
   "ili_pct_north": null,
   "hospitals_multipathogen": 216,
   "outpatient_top3": [
    {
     "name": "流感病毒",
-    "pct": 44.4
+    "pct": 48.3
    },
    {
     "name": "人偏肺病毒",
@@ -21,101 +21,101 @@
    },
    {
     "name": "鼻病毒",
-    "pct": 5.1
+    "pct": 4.5
    }
   ],
   "inpatient_top3": [
    {
     "name": "流感病毒",
-    "pct": 20.6
+    "pct": 20.0
    },
    {
     "name": "人偏肺病毒",
-    "pct": 8.8
+    "pct": 8.1
    },
    {
     "name": "鼻病毒",
-    "pct": 5.1
+    "pct": 4.7
    }
   ],
-  "analysis": "结合全国门急诊发热病例监测情况、哨点医院门急诊流感样病例就诊情况、多病原检测等监测结果分析显示，检出均为已知常见病原体，没有发现未知病原体及其导致的新发传染病。流感病毒是当前主要流行的急性呼吸道传染病病原体。全国流感活动整体上升趋缓，流行毒株以甲型H1N1亚型为主；5～14岁病例组检测阳性率高于其他年龄组。人偏肺病毒检测阳性率本周有所波动，0～4岁病例组检测阳性率高于其他年龄组。鼻病毒检测阳性率呈下降趋势。呼吸道合胞病毒检测阳性率在0～4岁病例组较高，且呈上升趋势。其他监测的呼吸道病原体阳性率处于低水平。 当前，我国已处于呼吸道传染病高发季。",
+  "analysis": "结合全国门急诊发热病例监测情况、哨点医院门急诊流感样病例就诊情况、多病原检测等监测结果分析显示，检出均为已知常见病原体，没有发现未知病原体及其导致的新发传染病。流感病毒是当前主要流行的急性呼吸道传染病病原体。全国流感活动呈上升趋势，流行毒株以甲型H1N1亚型为主，5～14岁病例组检测阳性率高于其他年龄组。人偏肺病毒检测阳性率在平台波动，0～4岁病例组检测阳性率高于其他年龄组。鼻病毒检测阳性率呈下降趋势。呼吸道合胞病毒检测阳性率在0～4岁病例组较高。其他监测的呼吸道病原体阳性率处于低水平。 当前，我国已处于呼吸道传染病高发季。",
   "pathogens": [
    {
     "name": "新型冠状病毒",
-    "outpatient": 0.3,
-    "outpatient_wow": 0.0,
-    "inpatient": 0.2,
-    "inpatient_wow": -0.4
+    "outpatient": 0.5,
+    "outpatient_wow": 0.2,
+    "inpatient": 0.3,
+    "inpatient_wow": 0.1
    },
    {
     "name": "流感病毒",
-    "outpatient": 44.4,
-    "outpatient_wow": 2.3,
-    "inpatient": 20.6,
-    "inpatient_wow": 1.3
+    "outpatient": 48.3,
+    "outpatient_wow": 4.0,
+    "inpatient": 20.0,
+    "inpatient_wow": -0.8
    },
    {
     "name": "呼吸道合胞病毒",
-    "outpatient": 2.4,
-    "outpatient_wow": 0.7,
-    "inpatient": 3.5,
-    "inpatient_wow": 0.3
+    "outpatient": 1.8,
+    "outpatient_wow": -0.5,
+    "inpatient": 3.4,
+    "inpatient_wow": 0.0
    },
    {
     "name": "腺病毒",
     "outpatient": 1.5,
-    "outpatient_wow": 0.1,
-    "inpatient": 1.1,
-    "inpatient_wow": 0.0
+    "outpatient_wow": 0.0,
+    "inpatient": 1.0,
+    "inpatient_wow": -0.1
    },
    {
     "name": "人偏肺病毒",
     "outpatient": 5.8,
-    "outpatient_wow": -0.7,
-    "inpatient": 8.8,
-    "inpatient_wow": 1.3
+    "outpatient_wow": 0.0,
+    "inpatient": 8.1,
+    "inpatient_wow": -0.6
    },
    {
     "name": "副流感病毒",
     "outpatient": 1.7,
-    "outpatient_wow": -0.4,
-    "inpatient": 1.8,
-    "inpatient_wow": -0.7
+    "outpatient_wow": 0.0,
+    "inpatient": 2.5,
+    "inpatient_wow": 0.7
    },
    {
     "name": "普通冠状病毒",
     "outpatient": 1.8,
-    "outpatient_wow": 0.3,
-    "inpatient": 1.5,
-    "inpatient_wow": 0.4
+    "outpatient_wow": 0.0,
+    "inpatient": 1.6,
+    "inpatient_wow": 0.1
    },
    {
     "name": "博卡病毒",
-    "outpatient": 1.0,
-    "outpatient_wow": 0.0,
-    "inpatient": 2.3,
-    "inpatient_wow": -0.2
+    "outpatient": 1.1,
+    "outpatient_wow": 0.1,
+    "inpatient": 2.0,
+    "inpatient_wow": -0.3
    },
    {
     "name": "鼻病毒",
-    "outpatient": 5.1,
-    "outpatient_wow": -0.7,
-    "inpatient": 5.1,
-    "inpatient_wow": 0.0
+    "outpatient": 4.5,
+    "outpatient_wow": -0.6,
+    "inpatient": 4.7,
+    "inpatient_wow": -0.4
    },
    {
     "name": "肠道病毒",
-    "outpatient": 2.0,
-    "outpatient_wow": 0.0,
-    "inpatient": 1.1,
-    "inpatient_wow": -0.1
+    "outpatient": 1.6,
+    "outpatient_wow": -0.4,
+    "inpatient": 1.4,
+    "inpatient_wow": 0.3
    },
    {
     "name": "肺炎支原体",
     "outpatient": 0.3,
-    "outpatient_wow": 0.2,
-    "inpatient": 0.9,
-    "inpatient_wow": -0.8
+    "outpatient_wow": 0.0,
+    "inpatient": 1.2,
+    "inpatient_wow": 0.2
    }
   ],
   "region_top3": {
@@ -180,8 +180,8 @@
     ],
     "inpatient": [
      "流感病毒",
-     "鼻病毒",
-     "人偏肺病毒"
+     "人偏肺病毒",
+     "鼻病毒"
     ]
    },
    {
@@ -205,124 +205,121 @@
   "stale": false
  },
  "cnic": {
-  "issue": 940,
-  "summary_as_of": "2026 年 12 月 20 日",
-  "summary": "· 监测数据显示，本周南方省份流感病毒检测阳性率上升，北方省份流感病毒检测阳性率下降，全国检 出流感阳性样本中 A(H1N1)pdm09 占比 81.9%，A(H3N2)占比 2.1%，B（Victoria）系占比 16.0%。全国共 报告 439 起流感样病例暴发疫情。\n· 国家流感中心对 2026 年 3 月 30 日－2026 年 12 月 20 日（以实验日期统计）期间收检的部分流感病 毒毒株进行抗原性分析，结果显示：在 A(H1N1)pdm09 亚型流感病毒毒株中有 95.8%（298/311）为 A/Missouri/11/2025 的类似株；在 A(H3N2)亚型流感病毒毒株中有 83.4%（577/692）为 A/Darwin/1454/2025 （鸡胚株）的类似株，91.5%（633/692）为 A/Darwin/1415/2025（细胞株）的类似株；在 B(Victoria)系流 感病毒毒株中有 93.8%（910/970）为 B/Tokyo/EIS13-175/2025 的类似株。\n· 国家流感中心对 2026 年 3 月 30 日以来收检的部分流感病毒毒株进行耐药性分析，结果显示：在 A(H1N1)pdm09 亚型、A(H3N2)亚型和 B(Victoria)系流感病毒毒株中分别有 0.3%（1/290）、0.2%（1/596） 和 0.3%（2/778）对神经氨酸酶抑制剂敏感性降低，其余 A(H1N1)pdm09 亚型、A(H3N2)亚型和 B(Victoria) 系流感病毒毒株均对神经氨酸酶抑制剂敏感。所有 A(H1N1)pdm09、A(H3N2)亚型和 B(Victoria)系流感病毒 毒株均对聚合酶抑制剂敏感。",
+  "issue": 941,
+  "summary_as_of": "2026 年 12 月 27 日",
+  "summary": "· 监测数据显示，本周南方省份流感病毒检测阳性率上升，北方省份流感病毒检测阳性率下降，全国检 出流感阳性样本中 A(H1N1)pdm09 占比 82.0%，A(H3N2)占比 1.4%，B（Victoria）系占比 16.6%。全国共 报告 443 起流感样病例暴发疫情。\n· 国家流感中心对 2026 年 3 月 30 日－2026 年 12 月 27 日（以实验日期统计）期间收检的部分流感病 毒毒株进行抗原性分析，结果显示：在 A(H1N1)pdm09 亚型流感病毒毒株中有 96.6%（364/377）为 A/Missouri/11/2025 的类似株；在 A(H3N2)亚型流感病毒毒株中有 83.4%（577/692）为 A/Darwin/1454/2025 （鸡胚株）的类似株，91.5%（633/692）为 A/Darwin/1415/2025（细胞株）的类似株；在 B(Victoria)系流 感病毒毒株中有 94.2%（980/1040）为 B/Tokyo/EIS13-175/2025 的类似株。\n· 国家流感中心对 2026 年 3 月 30 日以来收检的部分流感病毒毒株进行耐药性分析，结果显示：在 A(H1N1)pdm09 亚型、A(H3N2)亚型和 B(Victoria)系流感病毒毒株中分别有 0.6%（2/346）、0.2%（1/663） 和 0.2%（2/892）对神经氨酸酶抑制剂敏感性降低或敏感性高度降低，其余 A(H1N1)pdm09 亚型、A(H3N2) 亚型和 B(Victoria)系流感病毒毒株均对神经氨酸酶抑制剂敏感。所有 A(H1N1)pdm09、A(H3N2)亚型和 B(Victoria)系流感病毒毒株均对聚合酶抑制剂敏感。",
   "ili": {
    "south": {
-    "current": 7.6,
-    "prev_week": 6.7,
+    "current": 9.4,
+    "prev_week": 7.6,
     "same_week_prior_years": {
-     "2023": 9.2,
-     "2024": 4.8,
-     "2025": 7.6
+     "2023": 10.6
     }
    },
    "north": {
-    "current": 7.6,
+    "current": 7.5,
     "prev_week": 7.6,
     "same_week_prior_years": {
-     "2024": 6.9,
-     "2025": 6.4,
-     "2026": 5.0
+     "2024": 6.6,
+     "2025": 7.1,
+     "2026": 4.2
     }
    }
   },
   "lab": {
    "south": {
-    "tested": 11199,
-    "positive": 4507,
-    "positive_pct": 40.2,
-    "a": 3601,
-    "h1n1pdm09": 3445,
-    "h1n1pdm09_pct": 76.4,
-    "h3n2": 156,
-    "h3n2_pct": 3.5,
+    "tested": 11720,
+    "positive": 5533,
+    "positive_pct": 47.2,
+    "a": 4505,
+    "h1n1pdm09": 4389,
+    "h1n1pdm09_pct": 79.3,
+    "h3n2": 116,
+    "h3n2_pct": 2.1,
     "a_unsubtyped": 0,
-    "b": 906,
+    "b": 1028,
     "b_unlineaged": 0,
-    "victoria": 906,
-    "victoria_pct": 20.1,
+    "victoria": 1028,
+    "victoria_pct": 18.6,
     "yamagata": 0
    },
    "north": {
-    "tested": 10552,
-    "positive": 4358,
-    "positive_pct": 41.3,
-    "a": 3843,
-    "h1n1pdm09": 3810,
-    "h1n1pdm09_pct": 87.4,
-    "h3n2": 33,
-    "h3n2_pct": 0.8,
+    "tested": 10471,
+    "positive": 4395,
+    "positive_pct": 42.0,
+    "a": 3776,
+    "h1n1pdm09": 3750,
+    "h1n1pdm09_pct": 85.3,
+    "h3n2": 26,
+    "h3n2_pct": 0.6,
     "a_unsubtyped": 0,
-    "b": 515,
+    "b": 619,
     "b_unlineaged": 0,
-    "victoria": 515,
-    "victoria_pct": 11.8,
+    "victoria": 619,
+    "victoria_pct": 14.1,
     "yamagata": 0
    },
    "total": {
-    "tested": 21751,
-    "positive": 8865,
-    "positive_pct": 40.8,
-    "a": 7444,
-    "h1n1pdm09": 7255,
-    "h1n1pdm09_pct": 81.9,
-    "h3n2": 189,
-    "h3n2_pct": 2.1,
+    "tested": 22191,
+    "positive": 9928,
+    "positive_pct": 44.7,
+    "a": 8281,
+    "h1n1pdm09": 8139,
+    "h1n1pdm09_pct": 82.0,
+    "h3n2": 142,
+    "h3n2_pct": 1.4,
     "a_unsubtyped": 0,
-    "b": 1421,
+    "b": 1647,
     "b_unlineaged": 0,
-    "victoria": 1421,
-    "victoria_pct": 16.0,
+    "victoria": 1647,
+    "victoria_pct": 16.6,
     "yamagata": 0
    }
   },
   "outbreaks_week": {
-   "total": 439,
+   "total": 443,
    "by_type": {
-    "A(H1N1)pdm09": 230,
-    "A(H3N2)": 5,
-    "A 型（亚型未显示）": 4,
-    "B(Victoria)": 43,
-    "B 型（系未显示）": 1,
-    "混合型": 80,
-    "流感阴性": 36,
-    "未检测": 40
+    "A(H1N1)pdm09": 224,
+    "A(H3N2)": 1,
+    "A 型（亚型未显示）": 5,
+    "B(Victoria)": 65,
+    "混合型": 76,
+    "流感阴性": 25,
+    "未检测": 47
    }
   },
   "outbreaks_season": {
    "year": 2026,
    "start_week": 14,
-   "end_week": 51,
-   "total": 2751,
+   "end_week": 52,
+   "total": 3175,
    "by_type": {
-    "B(Victoria)": 563,
-    "A(H3N2)": 130,
-    "A(H1N1)pdm09": 1315,
-    "A 型（亚型未显示）": 36,
-    "B 型（分系未显示）": 11,
-    "混合型": 394,
-    "流感阴性": 173,
-    "未检测": 129
+    "B(Victoria)": 630,
+    "A(H3N2)": 131,
+    "A(H1N1)pdm09": 1552,
+    "A 型（亚型未显示）": 40,
+    "B 型（分系未显示）": 10,
+    "混合型": 468,
+    "流感阴性": 196,
+    "未检测": 148
    },
-   "south": 1412,
-   "north": 1339,
+   "south": 1701,
+   "north": 1474,
    "by_region": {
-    "西南": 993,
-    "华北": 303,
-    "西北": 344,
-    "华南": 122,
-    "华东": 563,
-    "华中": 112,
-    "东北": 314
+    "西南": 1166,
+    "华北": 312,
+    "西北": 373,
+    "华南": 158,
+    "华东": 701,
+    "华中": 124,
+    "东北": 341
    }
   },
-  "source_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/t20261224_1843898.htm",
-  "pdf_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/P020261230551991795561.pdf",
+  "source_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/t20261231_1844151.htm",
+  "pdf_url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/202612/P020261231481851238038.pdf",
   "year": 2026,
-  "week": 51,
-  "published": "2026-12-24",
+  "week": 52,
+  "published": "2026-12-31",
   "warnings": [],
   "stale": false
  },
@@ -405,6 +402,6 @@
    "total_deaths": 6,
    "stale": true
   },
-  "updated": "2026-12-31 01:30:49 +08:00"
+  "updated": "2027-01-01 00:46:12 +08:00"
  }
 }
